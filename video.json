@@ -1,1 +1,15 @@
-
+{
+  "version": "1.0",
+  "title": "Вышло обновление",
+  "description": "Что нового:\n● ",
+  "imageUrl": "",
+  "downloadUrl": "",
+  "forceUpdate": true,
+  "showLimit": 0,
+  "color_backround": "#FFFFFF",
+  "color_title": "#ff0000",
+  "color_description": "#4B5563",
+  "color_accent": "#006400",
+  "imit": 0,
+  "id": "88CAA3034C07DDAC, F919C119684E8C25:2026-12-31"
+}
